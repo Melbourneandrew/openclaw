@@ -1,0 +1,38 @@
+{
+  "name": "@openclaw/agentmail",
+  "version": "2026.1.31",
+  "description": "OpenClaw AgentMail email channel plugin",
+  "type": "module",
+  "dependencies": {
+    "agentmail": "^0.2.9",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "openclaw": "workspace:*"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "channel": {
+      "id": "agentmail",
+      "label": "Email (AgentMail)",
+      "selectionLabel": "Email (AgentMail)",
+      "docsPath": "/channels/agentmail",
+      "docsLabel": "agentmail",
+      "blurb": "Email inboxes and webhooks powered by AgentMail.",
+      "order": 76,
+      "aliases": [
+        "agentmail",
+        "email-agentmail",
+        "mail"
+      ],
+      "quickstartAllowFrom": true
+    },
+    "install": {
+      "npmSpec": "@openclaw/agentmail",
+      "localPath": "extensions/agentmail",
+      "defaultChoice": "npm"
+    }
+  }
+}
